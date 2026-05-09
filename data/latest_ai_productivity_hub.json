@@ -1,0 +1,39 @@
+{
+  "channel": "ai_productivity_hub",
+  "script": {
+    "hook": "Stop using AI tools blindly if you want to unlock their full potential",
+    "body": "Most users rely on default settings, hindering results",
+    "cta": "Learn the #1 mistake and optimize your workflow",
+    "full_transcript": "Stop using AI tools blindly if you want to unlock their full potential. Most users rely on default settings, hindering results. Learn the #1 mistake and optimize your workflow"
+  },
+  "manifest": [
+    {
+      "scene_id": 1,
+      "search_query": "futuristic cityscape with neon lights",
+      "emotional_intent": "excitement",
+      "overlay_text": "Stop using AI tools blindly",
+      "video_url": "https://videos.pexels.com/video-files/34729856/14722007_360_640_30fps.mp4"
+    },
+    {
+      "scene_id": 2,
+      "search_query": "close-up of person staring at computer screen with default settings",
+      "emotional_intent": "frustration",
+      "overlay_text": "if you want to unlock their full potential",
+      "video_url": "https://videos.pexels.com/video-files/7600543/7600543-hd_720_1280_30fps.mp4"
+    },
+    {
+      "scene_id": 3,
+      "search_query": "animation of gears and cogs with a red X marked through it",
+      "emotional_intent": "warning",
+      "overlay_text": "Most users rely on default settings, hindering results",
+      "video_url": "https://videos.pexels.com/video-files/35069359/14855321_360_640_30fps.mp4"
+    },
+    {
+      "scene_id": 4,
+      "search_query": "neon-lit coding screen with optimized workflow",
+      "emotional_intent": "optimism",
+      "overlay_text": "Learn the #1 mistake and optimize your workflow",
+      "video_url": "https://videos.pexels.com/video-files/34459460/14601221_360_640_25fps.mp4"
+    }
+  ]
+}

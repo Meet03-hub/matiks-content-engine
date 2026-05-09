@@ -1,0 +1,39 @@
+{
+  "channel": "wealth_psychology",
+  "script": {
+    "hook": "I analyzed 100 millionaire budgets and found one common pattern...",
+    "body": "They prioritize needs over wants, allocating 50% to necessities",
+    "cta": "Start your own budget today",
+    "full_transcript": "I analyzed 100 millionaire budgets and found one common pattern: they prioritize needs over wants, allocating 50% to necessities. This simple habit sets them up for financial freedom. Start your own budget today and take the first step towards building wealth"
+  },
+  "manifest": [
+    {
+      "scene_id": 1,
+      "search_query": "luxury black and gold background",
+      "emotional_intent": "sophistication",
+      "overlay_text": "I analyzed 100 millionaire budgets",
+      "video_url": "https://videos.pexels.com/video-files/7677807/7677807-hd_720_1280_25fps.mp4"
+    },
+    {
+      "scene_id": 2,
+      "search_query": "simple budget spreadsheet on a luxury desk",
+      "emotional_intent": "clarity",
+      "overlay_text": "and found one common pattern: they prioritize needs over wants",
+      "video_url": "https://videos.pexels.com/video-files/6781916/6781916-hd_1080_1920_30fps.mp4"
+    },
+    {
+      "scene_id": 3,
+      "search_query": "50% allocation graph with gold and black colors",
+      "emotional_intent": "insight",
+      "overlay_text": "allocating 50% to necessities",
+      "video_url": "https://videos.pexels.com/video-files/6931577/6931577-hd_1080_1920_25fps.mp4"
+    },
+    {
+      "scene_id": 4,
+      "search_query": "person holding a black and gold wallet with a cityscape in the background",
+      "emotional_intent": "empowerment",
+      "overlay_text": "Start your own budget today and take the first step towards building wealth",
+      "video_url": "https://videos.pexels.com/video-files/6353331/6353331-hd_1080_1920_30fps.mp4"
+    }
+  ]
+}

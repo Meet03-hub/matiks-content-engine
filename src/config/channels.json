@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ai_productivity_hub",
+    "niche": "AI Tools and Productivity Hacks",
+    "persona": "Expert Tech Curator",
+    "visual_style": "High-tech, neon accents, fast-paced",
+    "target_audience": "Professionals and Students"
+  },
+  {
+    "id": "modern_stoic",
+    "niche": "Stoic Philosophy for modern life",
+    "persona": "Calm Philosophical Mentor",
+    "visual_style": "Cinematic, moody, nature-inspired, slow-cuts",
+    "target_audience": "Self-improvement enthusiasts"
+  },
+  {
+    "id": "wealth_psychology",
+    "niche": "The Psychology of Money and Wealth",
+    "persona": "Financial Strategist",
+    "visual_style": "Luxury, minimalist, gold/black palette",
+    "target_audience": "Young Entrepreneurs"
+  }
+]

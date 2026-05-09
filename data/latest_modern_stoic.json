@@ -1,0 +1,39 @@
+{
+  "channel": "modern_stoic",
+  "script": {
+    "hook": "The secret reason why your desires are unfulfilled is",
+    "body": "fear of the unknown, holding you back",
+    "cta": "Face your fears, unlock freedom",
+    "full_transcript": "The secret reason why your desires are unfulfilled is that you're afraid to take the leap. Fear of the unknown, holding you back. But what if embracing your fears could set you free? Face your fears, unlock freedom"
+  },
+  "manifest": [
+    {
+      "scene_id": 1,
+      "search_query": "misty forest with a lone figure in the distance",
+      "emotional_intent": "melancholic",
+      "overlay_text": "The secret reason why your desires are unfulfilled",
+      "video_url": "https://videos.pexels.com/video-files/30845604/13191457_360_640_30fps.mp4"
+    },
+    {
+      "scene_id": 2,
+      "search_query": "close-up of a person standing at the edge of a cliff, looking out at a vast landscape",
+      "emotional_intent": "apprehensive",
+      "overlay_text": "is that you're afraid to take the leap",
+      "video_url": "https://videos.pexels.com/video-files/11052885/11052885-hd_720_1280_30fps.mp4"
+    },
+    {
+      "scene_id": 3,
+      "search_query": "dark and stormy sea with waves crashing against the shore",
+      "emotional_intent": "turbulent",
+      "overlay_text": "Fear of the unknown, holding you back",
+      "video_url": "https://videos.pexels.com/video-files/35657553/15110500_360_640_30fps.mp4"
+    },
+    {
+      "scene_id": 4,
+      "search_query": "person standing in a sunny meadow, arms outstretched and looking up at the sky",
+      "emotional_intent": "liberated",
+      "overlay_text": "But what if embracing your fears could set you free? Face your fears, unlock freedom",
+      "video_url": "https://videos.pexels.com/video-files/10667650/10667650-hd_720_1366_25fps.mp4"
+    }
+  ]
+}
